@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="veiwport" content="width=device-width, initial-scale=1.0">
+        <title>Qr-code-generator</title>
+
+        <link rel="stylesheet" href="style.css">
+
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <div class="floating-icons">
+        <span>🔗</span>
+        <span>📱</span>
+        <span>⚙️</span>
+        <span>🌀</span>
+        <span>✨</span>
+    </div>
+    
+    <div class="qr-container">
+        <h2>QR Code Generator</h2>
+        <input type="text" id="qrText" class="qr-input" placeholder="Enter your link">
+        <button onclick="generateQR()" class="qr-btn">Generate QR</button>
+        <div class="qr-output" id="qrBox"></div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+    <script>
+    function generateQR() {
+        let text = document.getElementById('qrText').value;
+        if (text.trim() === "") {
+            alert("Please enter a link");
+            return;
+        }
+        document.getElementById('qrBox').innerHTML =`<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${text}" />`;
+    }
+    </script>
+
+
+</body>
+</html>

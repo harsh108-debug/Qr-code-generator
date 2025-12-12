@@ -1,0 +1,133 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: #e0e5ec;  /* classic neumorphism background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.qr-container {
+  background: #e0e5ec;
+  padding: 40px;
+  border-radius: 30px;
+  width: 350px;
+  box-shadow: 
+       10px 10px 20px #bebebe,
+      -10px -10px 20px#ffffff;
+  text-align: center;
+}
+/* Heading */
+.qr-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* Neumorphic input box */
+.qr-input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background: #e0e5ec;
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Neumorphic button */
+.qr-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 17px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  background: #e0e5ec;
+  box-shadow: 
+      5px 5px 10px #bebebe,
+      -5px -5px 10px #ffffff;
+  transition: 0.2s ease;
+}
+
+.qr-btn:active {
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+}
+
+/* Neumorphic QR display box */
+.qr-output {
+  margin-top: 25px;
+  padding: 20px;
+  border-radius: 20px;
+  background: #e0e5ec;
+  box-shadow: inset 5px 5px 10px #bebebe,
+              inset -5px -5px 10px #ffffff;
+}
+
+.floating-icons {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;     /* stays behind the QR box */
+}
+
+.floating-icons span {
+  position: absolute;
+  font-size: 40px;
+  opacity: 0.15;
+  animation: floatIcon 8s infinite ease-in-out;
+}
+
+/* Different positions + speeds */
+.floating-icons span:nth-child(1) {
+  left: 10%;
+  top: 70%;
+  animation-duration: 12s;
+}
+
+.floating-icons span:nth-child(2) {
+  left: 30%;
+  top: 20%;
+  animation-duration: 10s;
+}
+
+.floating-icons span:nth-child(3) {
+  left: 50%;
+  top: 80%;
+  animation-duration: 14s;
+}
+
+.floating-icons span:nth-child(4) {
+  left: 70%;
+  top: 30%;
+  animation-duration: 11s;
+}
+
+.floating-icons span:nth-child(5) {
+  left: 85%;
+  top: 60%;
+  animation-duration: 15s;
+}
+
+/* Floating animation */
+@keyframes floatIcon {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-40px) rotate(10deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+.floating-icons span {
+  text-shadow:
+    3px 3px 6px #bebebe,
+    -3px -3px 6px #ffffff;
+}
